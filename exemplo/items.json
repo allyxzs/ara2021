@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Studio house shell",
+   "wall_length_m": 64,
+   "wall_height_m": 2.8,
+   "layer_height_mm": 25,
+   "print_speed_m_min": 7
+  },
+  {
+   "name": "Duplex shell",
+   "wall_length_m": 110,
+   "wall_height_m": 3.2,
+   "layer_height_mm": 30,
+   "print_speed_m_min": 8
+  },
+  {
+   "name": "Garden wall and studio",
+   "wall_length_m": 48,
+   "wall_height_m": 2.4,
+   "layer_height_mm": 20,
+   "print_speed_m_min": 6
+  },
+  {
+   "name": "Rural clinic shell",
+   "wall_length_m": 92,
+   "wall_height_m": 3.0,
+   "layer_height_mm": 28,
+   "print_speed_m_min": 7.5
+  },
+  {
+   "name": "School block shell",
+   "wall_length_m": 118,
+   "wall_height_m": 3.4,
+   "layer_height_mm": 35,
+   "print_speed_m_min": 9
+  }
+ ]
+}
